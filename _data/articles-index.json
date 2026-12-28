@@ -1,11 +1,65 @@
 {
-  "generated_at": "2026-12-28T10:14:11.039Z",
-  "count": 270,
+  "generated_at": "2026-12-28T10:47:21.791Z",
+  "count": 272,
   "by_lang": {
-    "ar": 135,
-    "en": 135
+    "ar": 136,
+    "en": 136
   },
   "articles": [
+    {
+      "title": "rustyfiles: The Rust-Written File Manager That Never Freezes... and Is Preparing to Conquer Linux",
+      "slug": "rustyfiles-rust-file-manager-linux-beta",
+      "date": "2026-12-28T09:46:00.000Z",
+      "category": "foss",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "rustyfiles is not just another file manager. It is an application written from scratch in Rust, drawn on the GPU, and opens a folder of 100,000 files in 0.1 seconds. It is currently available for Windows, with experimental builds for Linux and macOS in the pipeline.",
+      "image": "rustyfiles-gnutux-en.png",
+      "tags": [
+        "rustyfiles",
+        "Rust",
+        "File Manager",
+        "Windows",
+        "Linux",
+        "macOS",
+        "Open Source",
+        "MIT"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-28-rustyfiles-rust-file-manager-linux-beta.md",
+      "_lang": "en",
+      "_cat": "foss"
+    },
+    {
+      "title": "rustyfiles: مدير الملفات المكتوب بلغة Rust الذي لا يتجمد... ويستعد لغزو لينكس",
+      "slug": "rustyfiles-rust-file-manager-linux-beta",
+      "date": "2026-12-28T09:45:00.000Z",
+      "category": "foss",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "rustyfiles ليس مجرد مدير ملفات آخر. إنه تطبيق مكتوب من الصفر بلغة Rust، يُرسم على معالج الرسوميات، ويفتح مجلداً يحتوي 100,000 ملف في 0.1 ثانية. متوفر حالياً للويندوز، مع نسخ تجريبية للينكس وماك في طور الإصدار.",
+      "image": "rustyfiles-gnutux-ar.png",
+      "tags": [
+        "rustyfiles",
+        "Rust",
+        "مدير ملفات",
+        "ويندوز",
+        "لينكس",
+        "ماك",
+        "مفتوح المصدر",
+        "MIT"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-28-rustyfiles-rust-file-manager-linux-beta.md",
+      "_lang": "ar",
+      "_cat": "foss"
+    },
     {
       "title": "GNUTUX OS: An Atomic System with an Arabic Identity, Promising to Redefine the Linux Experience",
       "slug": "gnutux-os-atomic-arabic-distro",
