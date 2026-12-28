@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-11-03T12:25:30.450Z",
+  "generated_at": "2026-12-28T10:14:08.104Z",
   "ar": [
+    {
+      "name": "gnutuxos-gnutux-ar.png",
+      "size": 533246,
+      "width": 1600,
+      "height": 900,
+      "last_modified_ts": 1798452823,
+      "path": "assets/images/ar/gnutuxos-gnutux-ar.png"
+    },
+    {
+      "name": "gnutuxos-gnutux-ar.webp",
+      "size": 232696,
+      "width": 1600,
+      "height": 900,
+      "last_modified_ts": 1798452823,
+      "path": "assets/images/ar/gnutuxos-gnutux-ar.webp"
+    },
     {
       "name": "affinity-linux-canva-announcement-gnutux-ar.png",
       "size": 438820,
@@ -1988,6 +2004,22 @@
   ],
   "en": [
     {
+      "name": "gnutuxos-gnutux-en.png",
+      "size": 550598,
+      "width": 1600,
+      "height": 900,
+      "last_modified_ts": 1798452823,
+      "path": "assets/images/en/gnutuxos-gnutux-en.png"
+    },
+    {
+      "name": "gnutuxos-gnutux-en.webp",
+      "size": 258430,
+      "width": 1600,
+      "height": 900,
+      "last_modified_ts": 1798452823,
+      "path": "assets/images/en/gnutuxos-gnutux-en.webp"
+    },
+    {
       "name": "affinity-linux-canva-announcement-gnutux-en.png",
       "size": 424953,
       "width": 1600,
@@ -3957,6 +3989,14 @@
     }
   ],
   "ar_map": {
+    "gnutuxos-gnutux-ar.png": {
+      "w": 1600,
+      "h": 900
+    },
+    "gnutuxos-gnutux-ar.webp": {
+      "w": 1600,
+      "h": 900
+    },
     "affinity-linux-canva-announcement-gnutux-ar.png": {
       "w": 1600,
       "h": 900
@@ -4951,6 +4991,14 @@
     }
   },
   "en_map": {
+    "gnutuxos-gnutux-en.png": {
+      "w": 1600,
+      "h": 900
+    },
+    "gnutuxos-gnutux-en.webp": {
+      "w": 1600,
+      "h": 900
+    },
     "affinity-linux-canva-announcement-gnutux-en.png": {
       "w": 1600,
       "h": 900
@@ -5936,6 +5984,6 @@
       "h": 576
     }
   },
-  "count_ar": 248,
-  "count_en": 246
+  "count_ar": 250,
+  "count_en": 248
 }
