@@ -1,11 +1,61 @@
 {
-  "generated_at": "2026-11-03T12:25:33.621Z",
-  "count": 268,
+  "generated_at": "2026-12-28T10:14:11.039Z",
+  "count": 270,
   "by_lang": {
-    "ar": 134,
-    "en": 134
+    "ar": 135,
+    "en": 135
   },
   "articles": [
+    {
+      "title": "GNUTUX OS: An Atomic System with an Arabic Identity, Promising to Redefine the Linux Experience",
+      "slug": "gnutux-os-atomic-arabic-distro",
+      "date": "2026-12-28T09:13:00.000Z",
+      "category": "gnulinux",
+      "also_in": [
+        "gnutux-projects"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "GNUTUX OS is not just another Linux distribution. It is an atomic system built on Fedora Kinoite with a full Arabic identity in black and gold, aiming to deliver a ready-to-use experience for work, study, and gaming from the very first moment, with automatic updates that require no reinstallation.",
+      "image": "gnutuxos-gnutux-en.png",
+      "tags": [
+        "GNUTUX OS",
+        "Fedora Kinoite",
+        "KDE Plasma",
+        "Atomic System",
+        "Linux Distributions",
+        "Arabic Identity"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-28-gnutux-os-atomic-arabic-distro.md",
+      "_lang": "en",
+      "_cat": "gnulinux"
+    },
+    {
+      "title": "GNUTUX OS: نظام ذري بهوية عربية يعد بإعادة تعريف تجربة لينكس",
+      "slug": "gnutux-os-atomic-arabic-distro",
+      "date": "2026-12-28T09:12:00.000Z",
+      "category": "gnulinux",
+      "also_in": [
+        "gnutux-projects"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "GNUTUX OS ليس مجرد توزيعة لينكس أخرى. إنه نظام ذري مبني على Fedora Kinoite بهوية عربية كاملة بالأسود والذهبي، يهدف إلى تقديم تجربة جاهزة للعمل والدراسة والألعاب منذ اللحظة الأولى، مع تحديثات تلقائية دون الحاجة لإعادة التثبيت.",
+      "image": "gnutuxos-gnutux-ar.png",
+      "tags": [
+        "GNUTUX OS",
+        "Fedora Kinoite",
+        "KDE Plasma",
+        "نظام ذري",
+        "توزيعات لينكس",
+        "هوية عربية"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-28-gnutux-os-atomic-arabic-distro.md",
+      "_lang": "ar",
+      "_cat": "gnulinux"
+    },
     {
       "title": "Affinity قادم إلى لينكس: عندما تدرك الشركات الكبرى أن اللعبة قد تغيرت",
       "slug": "affinity-linux-canva-announcement",
