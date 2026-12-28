@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-28T10:47:32.903Z",
+  "generated_at": "2026-12-28T10:58:03.004Z",
   "ar": [
+    {
+      "name": "rustyard-gnutux-ar.png",
+      "size": 482191,
+      "width": 1600,
+      "height": 900,
+      "last_modified_ts": 1798455461,
+      "path": "assets/images/ar/rustyard-gnutux-ar.png"
+    },
+    {
+      "name": "rustyard-gnutux-ar.webp",
+      "size": 194812,
+      "width": 1600,
+      "height": 900,
+      "last_modified_ts": 1798455461,
+      "path": "assets/images/ar/rustyard-gnutux-ar.webp"
+    },
     {
       "name": "rustyfiles-gnutux-ar.png",
       "size": 501615,
@@ -2020,6 +2036,22 @@
   ],
   "en": [
     {
+      "name": "rustyard-gnutux-en.png",
+      "size": 499816,
+      "width": 1600,
+      "height": 900,
+      "last_modified_ts": 1798455461,
+      "path": "assets/images/en/rustyard-gnutux-en.png"
+    },
+    {
+      "name": "rustyard-gnutux-en.webp",
+      "size": 219196,
+      "width": 1600,
+      "height": 900,
+      "last_modified_ts": 1798455461,
+      "path": "assets/images/en/rustyard-gnutux-en.webp"
+    },
+    {
       "name": "rustyfiles-gnutux-en.png",
       "size": 500114,
       "width": 1600,
@@ -4021,6 +4053,14 @@
     }
   ],
   "ar_map": {
+    "rustyard-gnutux-ar.png": {
+      "w": 1600,
+      "h": 900
+    },
+    "rustyard-gnutux-ar.webp": {
+      "w": 1600,
+      "h": 900
+    },
     "rustyfiles-gnutux-ar.png": {
       "w": 1600,
       "h": 900
@@ -5031,6 +5071,14 @@
     }
   },
   "en_map": {
+    "rustyard-gnutux-en.png": {
+      "w": 1600,
+      "h": 900
+    },
+    "rustyard-gnutux-en.webp": {
+      "w": 1600,
+      "h": 900
+    },
     "rustyfiles-gnutux-en.png": {
       "w": 1600,
       "h": 900
@@ -6032,6 +6080,6 @@
       "h": 576
     }
   },
-  "count_ar": 252,
-  "count_en": 250
+  "count_ar": 254,
+  "count_en": 252
 }
