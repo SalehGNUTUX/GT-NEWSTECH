@@ -1,11 +1,65 @@
 {
-  "generated_at": "2026-12-28T10:47:21.791Z",
-  "count": 272,
+  "generated_at": "2026-12-28T10:58:04.334Z",
+  "count": 274,
   "by_lang": {
-    "ar": 136,
-    "en": 136
+    "ar": 137,
+    "en": 137
   },
   "articles": [
+    {
+      "title": "Rustyard: The Open App Store That Finds Rust Alternatives for Every Program You Use",
+      "slug": "rustyard-rust-app-store",
+      "date": "2026-12-28T09:57:00.000Z",
+      "category": "foss",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "Rustyard is an open-source app store and package manager for software written in Rust. Type the name of a program you use, such as VS Code, grep, or TeamViewer, and it shows you the Rust alternatives (Zed, ripgrep, RustDesk), how closely each one replaces it, and what it can't do yet. One click installs it on Windows, macOS, or Linux.",
+      "image": "rustyard-gnutux-en.png",
+      "tags": [
+        "Rustyard",
+        "Rust",
+        "App Store",
+        "Alternatives",
+        "Open Source",
+        "MIT",
+        "MCP",
+        "API"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-28-rustyard-rust-app-store.md",
+      "_lang": "en",
+      "_cat": "foss"
+    },
+    {
+      "title": "Rustyard: متجر التطبيقات المفتوح الذي يجد لك بدائل Rust لكل برنامج تستخدمه",
+      "slug": "rustyard-rust-app-store",
+      "date": "2026-12-28T09:56:00.000Z",
+      "category": "foss",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "Rustyard هو متجر تطبيقات مفتوح المصدر ومدير حزم للبرامج المكتوبة بلغة Rust. اكتب اسم برنامج تستخدمه مثل VS Code أو grep أو TeamViewer، وسيعرض لك بدائله المكتوبة بـ Rust مثل Zed وripgrep وRustDesk، مع مدى توافقها وما لا تستطيع فعله بعد. التثبيت بنقرة واحدة على ويندوز وماك ولينكس.",
+      "image": "rustyard-gnutux-ar.png",
+      "tags": [
+        "Rustyard",
+        "Rust",
+        "متجر تطبيقات",
+        "بدائل",
+        "مفتوح المصدر",
+        "MIT",
+        "MCP",
+        "API"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-28-rustyard-rust-app-store.md",
+      "_lang": "ar",
+      "_cat": "foss"
+    },
     {
       "title": "rustyfiles: The Rust-Written File Manager That Never Freezes... and Is Preparing to Conquer Linux",
       "slug": "rustyfiles-rust-file-manager-linux-beta",
