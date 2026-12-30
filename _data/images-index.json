@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-28T10:58:03.004Z",
+  "generated_at": "2026-12-30T11:03:31.541Z",
   "ar": [
+    {
+      "name": "cloudflare-security-audit-gnutux-ar.jpg",
+      "size": 151790,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798628588,
+      "path": "assets/images/ar/cloudflare-security-audit-gnutux-ar.jpg"
+    },
+    {
+      "name": "cloudflare-security-audit-gnutux-ar.webp",
+      "size": 112554,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798628588,
+      "path": "assets/images/ar/cloudflare-security-audit-gnutux-ar.webp"
+    },
     {
       "name": "rustyard-gnutux-ar.png",
       "size": 482191,
@@ -2036,6 +2052,22 @@
   ],
   "en": [
     {
+      "name": "cloudflare-security-audit-gnutux-en.jpg",
+      "size": 159321,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798628588,
+      "path": "assets/images/en/cloudflare-security-audit-gnutux-en.jpg"
+    },
+    {
+      "name": "cloudflare-security-audit-gnutux-en.webp",
+      "size": 119104,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798628588,
+      "path": "assets/images/en/cloudflare-security-audit-gnutux-en.webp"
+    },
+    {
       "name": "rustyard-gnutux-en.png",
       "size": 499816,
       "width": 1600,
@@ -4053,6 +4085,14 @@
     }
   ],
   "ar_map": {
+    "cloudflare-security-audit-gnutux-ar.jpg": {
+      "w": 1344,
+      "h": 756
+    },
+    "cloudflare-security-audit-gnutux-ar.webp": {
+      "w": 1344,
+      "h": 756
+    },
     "rustyard-gnutux-ar.png": {
       "w": 1600,
       "h": 900
@@ -5071,6 +5111,14 @@
     }
   },
   "en_map": {
+    "cloudflare-security-audit-gnutux-en.jpg": {
+      "w": 1344,
+      "h": 756
+    },
+    "cloudflare-security-audit-gnutux-en.webp": {
+      "w": 1344,
+      "h": 756
+    },
     "rustyard-gnutux-en.png": {
       "w": 1600,
       "h": 900
@@ -6080,6 +6128,6 @@
       "h": 576
     }
   },
-  "count_ar": 254,
-  "count_en": 252
+  "count_ar": 256,
+  "count_en": 254
 }
