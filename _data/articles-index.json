@@ -1,11 +1,67 @@
 {
-  "generated_at": "2026-12-30T11:03:34.303Z",
-  "count": 276,
+  "generated_at": "2026-12-30T11:14:22.908Z",
+  "count": 278,
   "by_lang": {
-    "ar": 138,
-    "en": 138
+    "ar": 139,
+    "en": 139
   },
   "articles": [
+    {
+      "title": "Open Skydive: The Open-Source Desktop Assistant That Controls Your Computer by Voice... with an Esc Button for Rescue",
+      "slug": "open-skydive-ai-desktop-assistant",
+      "date": "2026-12-30T10:13:00.000Z",
+      "category": "ai",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "Open Skydive is an open-source alternative to OpenAI Skydive for macOS, Windows, and Linux. Speak or type across any app, watch the blue pointer aim, approve sensitive steps, or press Esc to take back control instantly. With local speech recognition, OCR, click approval, and private-by-default design.",
+      "image": "open-skydive-gnutux-en.jpg",
+      "tags": [
+        "Open Skydive",
+        "AI",
+        "Desktop Assistant",
+        "Valen Team",
+        "Apache 2.0",
+        "MCP",
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-30-open-skydive-ai-desktop-assistant.md",
+      "_lang": "en",
+      "_cat": "ai"
+    },
+    {
+      "title": "Open Skydive: المساعد المكتبي مفتوح المصدر الذي يتحكم في حاسوبك بصوتك... مع زر Esc للنجدة",
+      "slug": "open-skydive-ai-desktop-assistant",
+      "date": "2026-12-30T10:12:00.000Z",
+      "category": "ai",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "Open Skydive هو بديل مفتوح المصدر لـ OpenAI Skydive، يعمل على ماك وويندوز ولينكس. تكلم أو اكتب عبر أي تطبيق، وشاهد المؤشر الأزرق يستهدف النقرات، ووافق على الخطوات الحساسة، أو اضغط Esc لاستعادة التحكم فوراً. مع تعرف صوتي محلي، وOCR، وموافقة على النقرات، وخصوصية افتراضية.",
+      "image": "open-skydive-gnutux-ar.jpg",
+      "tags": [
+        "Open Skydive",
+        "ذكاء اصطناعي",
+        "مساعد مكتبي",
+        "Valen Team",
+        "Apache 2.0",
+        "MCP",
+        "ويندوز",
+        "لينكس",
+        "ماك"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-30-open-skydive-ai-desktop-assistant.md",
+      "_lang": "ar",
+      "_cat": "ai"
+    },
     {
       "title": "security-audit: Cloudflare's Skill That Turns Your Coding Agent into a Security Auditor",
       "slug": "cloudflare-security-audit-skill",
