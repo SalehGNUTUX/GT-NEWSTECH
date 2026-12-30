@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-30T11:03:31.541Z",
+  "generated_at": "2026-12-30T11:14:17.595Z",
   "ar": [
+    {
+      "name": "open-skydive-gnutux-ar.jpg",
+      "size": 153261,
+      "width": 1344,
+      "height": 757,
+      "last_modified_ts": 1798629237,
+      "path": "assets/images/ar/open-skydive-gnutux-ar.jpg"
+    },
+    {
+      "name": "open-skydive-gnutux-ar.webp",
+      "size": 106434,
+      "width": 1344,
+      "height": 757,
+      "last_modified_ts": 1798629237,
+      "path": "assets/images/ar/open-skydive-gnutux-ar.webp"
+    },
     {
       "name": "cloudflare-security-audit-gnutux-ar.jpg",
       "size": 151790,
@@ -2052,6 +2068,22 @@
   ],
   "en": [
     {
+      "name": "open-skydive-gnutux-en.jpg",
+      "size": 160063,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798629237,
+      "path": "assets/images/en/open-skydive-gnutux-en.jpg"
+    },
+    {
+      "name": "open-skydive-gnutux-en.webp",
+      "size": 115098,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798629237,
+      "path": "assets/images/en/open-skydive-gnutux-en.webp"
+    },
+    {
       "name": "cloudflare-security-audit-gnutux-en.jpg",
       "size": 159321,
       "width": 1344,
@@ -4085,6 +4117,14 @@
     }
   ],
   "ar_map": {
+    "open-skydive-gnutux-ar.jpg": {
+      "w": 1344,
+      "h": 757
+    },
+    "open-skydive-gnutux-ar.webp": {
+      "w": 1344,
+      "h": 757
+    },
     "cloudflare-security-audit-gnutux-ar.jpg": {
       "w": 1344,
       "h": 756
@@ -5111,6 +5151,14 @@
     }
   },
   "en_map": {
+    "open-skydive-gnutux-en.jpg": {
+      "w": 1344,
+      "h": 756
+    },
+    "open-skydive-gnutux-en.webp": {
+      "w": 1344,
+      "h": 756
+    },
     "cloudflare-security-audit-gnutux-en.jpg": {
       "w": 1344,
       "h": 756
@@ -6128,6 +6176,6 @@
       "h": 576
     }
   },
-  "count_ar": 256,
-  "count_en": 254
+  "count_ar": 258,
+  "count_en": 256
 }
