@@ -1,11 +1,63 @@
 {
-  "generated_at": "2026-12-28T10:58:04.334Z",
-  "count": 274,
+  "generated_at": "2026-12-30T11:03:34.303Z",
+  "count": 276,
   "by_lang": {
-    "ar": 137,
-    "en": 137
+    "ar": 138,
+    "en": 138
   },
   "articles": [
+    {
+      "title": "security-audit: Cloudflare's Skill That Turns Your Coding Agent into a Security Auditor",
+      "slug": "cloudflare-security-audit-skill",
+      "date": "2026-12-30T10:02:00.000Z",
+      "category": "foss",
+      "also_in": [
+        "ai"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "Cloudflare has released an open-source skill called security-audit that turns a coding agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduce findings in a sandbox.",
+      "image": "cloudflare-security-audit-gnutux-en.jpg",
+      "tags": [
+        "Cloudflare",
+        "Security",
+        "Security Audit",
+        "Coding Agent",
+        "MCP",
+        "Open Source",
+        "MIT"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-30-cloudflare-security-audit-skill.md",
+      "_lang": "en",
+      "_cat": "foss"
+    },
+    {
+      "title": "security-audit: مهارة Cloudflare التي تحوّل وكيل البرمجة إلى مدقّق أمني",
+      "slug": "cloudflare-security-audit-skill",
+      "date": "2026-12-30T10:01:00.000Z",
+      "category": "foss",
+      "also_in": [
+        "ai"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "أصدرت Cloudflare مهارة مفتوحة المصدر باسم security-audit تحوّل وكيل البرمجة إلى مدقّق أمني. تفحص قاعدة الشيفرة كاملة، تراجع كل تغيير في CI مقابل نتيجة التدقيق، ويمكنها التعمق عبر سير عمل من ست مراحل بوكلاء معزولين يعيدون إنتاج النتائج في صندوق رمل.",
+      "image": "cloudflare-security-audit-gnutux-ar.jpg",
+      "tags": [
+        "Cloudflare",
+        "أمن معلومات",
+        "تدقيق أمني",
+        "وكيل برمجة",
+        "MCP",
+        "مفتوح المصدر",
+        "MIT"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-30-cloudflare-security-audit-skill.md",
+      "_lang": "ar",
+      "_cat": "foss"
+    },
     {
       "title": "Rustyard: The Open App Store That Finds Rust Alternatives for Every Program You Use",
       "slug": "rustyard-rust-app-store",
