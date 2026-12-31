@@ -1,11 +1,39 @@
 {
-  "generated_at": "2026-12-31T12:03:20.795Z",
-  "count": 282,
+  "generated_at": "2026-12-31T12:08:34.822Z",
+  "count": 284,
   "by_lang": {
-    "ar": 141,
-    "en": 141
+    "ar": 142,
+    "en": 142
   },
   "articles": [
+    {
+      "title": "Tinydroid: تشغيل تطبيقات أندرويد على حاسوبك في 50 ميجابايت من الذاكرة... بدون محاكي",
+      "slug": "tinydroid-android-apps-without-emulator",
+      "date": "2026-12-31T11:05:00.000Z",
+      "category": "ai",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "Tinydroid ليس محاكياً لأندرويد. إنه طبقة توافق مثل Wine، لكن لتطبيقات أندرويد: تشغّل تطبيقات أندرويد 11 في عملية واحدة، دون جهاز افتراضي، على ويندوز ولينكس وفي المتصفح. نفس التطبيق: 2,962 ميجابايت في محاكي Android Studio، و6 ميجابايت في Tinydroid.",
+      "image": "tinydroid-gnutux-ar.jpg",
+      "tags": [
+        "Tinydroid",
+        "أندرويد",
+        "Rust",
+        "محاكي",
+        "طبقة توافق",
+        "ويندوز",
+        "لينكس",
+        "WebAssembly",
+        "مفتوح المصدر"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-31-tinydroid-android-apps-without-emulator.md",
+      "_lang": "ar",
+      "_cat": "ai"
+    },
     {
       "title": "ffmpeg-skill: Video Editing for AI Agents... One Command and Self-Verification",
       "slug": "ffmpeg-skill-video-editing-ai-agents",
@@ -117,6 +145,34 @@
       "_file": "2026-12-31-sadeem-45-atomic-linux-distro.md",
       "_lang": "ar",
       "_cat": "gnulinux"
+    },
+    {
+      "title": "Tinydroid: Run Android Apps on Your Computer in 50 MB of RAM... Without an Emulator",
+      "slug": "tinydroid-android-apps-without-emulator",
+      "date": "2026-12-31T10:07:00.000Z",
+      "category": "ai",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "Tinydroid is not an Android emulator. It is a compatibility layer like Wine, but for Android apps: it runs Android 11 apps in one process, with no virtual machine, on Windows, Linux, and in the browser. The same app: 2,962 MB in Android Studio's emulator, 6 MB in Tinydroid.",
+      "image": "tinydroid-gnutux-en.jpg",
+      "tags": [
+        "Tinydroid",
+        "Android",
+        "Rust",
+        "Emulator",
+        "Compatibility Layer",
+        "Windows",
+        "Linux",
+        "WebAssembly",
+        "Open Source"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-31-tinydroid-android-apps-without-emulator.md",
+      "_lang": "en",
+      "_cat": "ai"
     },
     {
       "title": "Open Skydive: The Open-Source Desktop Assistant That Controls Your Computer by Voice... with an Esc Button for Rescue",
