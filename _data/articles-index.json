@@ -1,11 +1,65 @@
 {
-  "generated_at": "2026-12-30T11:14:22.908Z",
-  "count": 278,
+  "generated_at": "2026-12-31T11:46:24.054Z",
+  "count": 280,
   "by_lang": {
-    "ar": 139,
-    "en": 139
+    "ar": 140,
+    "en": 140
   },
   "articles": [
+    {
+      "title": "Sadeem 45: An Atomic Linux Distribution Ready for Work and Creativity with a Distinctive Identity",
+      "slug": "sadeem-45-atomic-linux-distro",
+      "date": "2026-12-31T10:45:00.000Z",
+      "category": "gnulinux",
+      "also_in": [
+        "foss"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "Sadeem 45 is an atomic Linux distribution built on Fedora Silverblue 45 and GNOME 51, with a distinctive visual identity and full Arabic support. It comes ready for work, creativity, and gaming from the first boot, with native GTK4 apps, a local AI manager, driver and container tools, and automatic updates with no setup.",
+      "image": "sadeem-project-gnutux-en.jpg",
+      "tags": [
+        "Sadeem 45",
+        "Sadeem",
+        "Fedora Silverblue",
+        "GNOME",
+        "Linux Distributions",
+        "Atomic System",
+        "Arabic Identity",
+        "BlueBuild"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-31-sadeem-45-atomic-linux-distro.md",
+      "_lang": "en",
+      "_cat": "gnulinux"
+    },
+    {
+      "title": "سديم 45: توزيعة لينكس ذرية جاهزة للعمل والإبداع بهوية عربية",
+      "slug": "sadeem-45-atomic-linux-distro",
+      "date": "2026-12-31T10:44:00.000Z",
+      "category": "gnulinux",
+      "also_in": [
+        "foss"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "سديم 45 توزيعة لينكس ذرية مبنية على Fedora Silverblue 45 وGNOME 51، بهوية بصرية مميزة ودعم كامل للعربية. تأتي جاهزة للعمل والإبداع والألعاب منذ الإقلاع الأول، مع تطبيقات أصلية بـ GTK4، ومدير ذكاء اصطناعي محلي، وأدوات تعريفات وحاويات، وتحديثات تلقائية دون إعداد.",
+      "image": "sadeem-project-gnutux-ar.jpg",
+      "tags": [
+        "سديم 45",
+        "Sadeem",
+        "Fedora Silverblue",
+        "GNOME",
+        "توزيعات لينكس",
+        "نظام ذري",
+        "هوية عربية",
+        "BlueBuild"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-31-sadeem-45-atomic-linux-distro.md",
+      "_lang": "ar",
+      "_cat": "gnulinux"
+    },
     {
       "title": "Open Skydive: The Open-Source Desktop Assistant That Controls Your Computer by Voice... with an Esc Button for Rescue",
       "slug": "open-skydive-ai-desktop-assistant",
