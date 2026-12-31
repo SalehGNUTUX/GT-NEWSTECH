@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-30T11:14:17.595Z",
+  "generated_at": "2026-12-31T11:46:35.135Z",
   "ar": [
+    {
+      "name": "sadeem-project-gnutux-ar.jpg",
+      "size": 158076,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798717560,
+      "path": "assets/images/ar/sadeem-project-gnutux-ar.jpg"
+    },
+    {
+      "name": "sadeem-project-gnutux-ar.webp",
+      "size": 112008,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798717560,
+      "path": "assets/images/ar/sadeem-project-gnutux-ar.webp"
+    },
     {
       "name": "open-skydive-gnutux-ar.jpg",
       "size": 153261,
@@ -2068,6 +2084,22 @@
   ],
   "en": [
     {
+      "name": "sadeem-project-gnutux-en.jpg",
+      "size": 165599,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798717560,
+      "path": "assets/images/en/sadeem-project-gnutux-en.jpg"
+    },
+    {
+      "name": "sadeem-project-gnutux-en.webp",
+      "size": 118278,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798717560,
+      "path": "assets/images/en/sadeem-project-gnutux-en.webp"
+    },
+    {
       "name": "open-skydive-gnutux-en.jpg",
       "size": 160063,
       "width": 1344,
@@ -4117,6 +4149,14 @@
     }
   ],
   "ar_map": {
+    "sadeem-project-gnutux-ar.jpg": {
+      "w": 1344,
+      "h": 756
+    },
+    "sadeem-project-gnutux-ar.webp": {
+      "w": 1344,
+      "h": 756
+    },
     "open-skydive-gnutux-ar.jpg": {
       "w": 1344,
       "h": 757
@@ -5151,6 +5191,14 @@
     }
   },
   "en_map": {
+    "sadeem-project-gnutux-en.jpg": {
+      "w": 1344,
+      "h": 756
+    },
+    "sadeem-project-gnutux-en.webp": {
+      "w": 1344,
+      "h": 756
+    },
     "open-skydive-gnutux-en.jpg": {
       "w": 1344,
       "h": 756
@@ -6176,6 +6224,6 @@
       "h": 576
     }
   },
-  "count_ar": 258,
-  "count_en": 256
+  "count_ar": 260,
+  "count_en": 258
 }
