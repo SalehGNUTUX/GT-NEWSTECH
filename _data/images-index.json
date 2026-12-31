@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-31T12:03:17.986Z",
+  "generated_at": "2026-12-31T12:08:32.641Z",
   "ar": [
+    {
+      "name": "tinydroid-gnutux-ar.jpg",
+      "size": 151970,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798718892,
+      "path": "assets/images/ar/tinydroid-gnutux-ar.jpg"
+    },
+    {
+      "name": "tinydroid-gnutux-ar.webp",
+      "size": 104336,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798718892,
+      "path": "assets/images/ar/tinydroid-gnutux-ar.webp"
+    },
     {
       "name": "ffmpeg-skill-gnutux-ar.jpg",
       "size": 142924,
@@ -2100,6 +2116,22 @@
   ],
   "en": [
     {
+      "name": "tinydroid-gnutux-en.jpg",
+      "size": 158615,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798718892,
+      "path": "assets/images/en/tinydroid-gnutux-en.jpg"
+    },
+    {
+      "name": "tinydroid-gnutux-en.webp",
+      "size": 111256,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798718892,
+      "path": "assets/images/en/tinydroid-gnutux-en.webp"
+    },
+    {
       "name": "ffmpeg-skill-gnutux-en.jpg",
       "size": 146427,
       "width": 1344,
@@ -4181,6 +4213,14 @@
     }
   ],
   "ar_map": {
+    "tinydroid-gnutux-ar.jpg": {
+      "w": 1344,
+      "h": 756
+    },
+    "tinydroid-gnutux-ar.webp": {
+      "w": 1344,
+      "h": 756
+    },
     "ffmpeg-skill-gnutux-ar.jpg": {
       "w": 1344,
       "h": 756
@@ -5231,6 +5271,14 @@
     }
   },
   "en_map": {
+    "tinydroid-gnutux-en.jpg": {
+      "w": 1344,
+      "h": 756
+    },
+    "tinydroid-gnutux-en.webp": {
+      "w": 1344,
+      "h": 756
+    },
     "ffmpeg-skill-gnutux-en.jpg": {
       "w": 1344,
       "h": 756
@@ -6272,6 +6320,6 @@
       "h": 576
     }
   },
-  "count_ar": 262,
-  "count_en": 260
+  "count_ar": 264,
+  "count_en": 262
 }
