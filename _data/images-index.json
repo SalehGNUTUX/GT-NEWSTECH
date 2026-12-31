@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-31T11:46:35.135Z",
+  "generated_at": "2026-12-31T12:03:17.986Z",
   "ar": [
+    {
+      "name": "ffmpeg-skill-gnutux-ar.jpg",
+      "size": 142924,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798718576,
+      "path": "assets/images/ar/ffmpeg-skill-gnutux-ar.jpg"
+    },
+    {
+      "name": "ffmpeg-skill-gnutux-ar.webp",
+      "size": 92482,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798718576,
+      "path": "assets/images/ar/ffmpeg-skill-gnutux-ar.webp"
+    },
     {
       "name": "sadeem-project-gnutux-ar.jpg",
       "size": 158076,
@@ -2084,6 +2100,22 @@
   ],
   "en": [
     {
+      "name": "ffmpeg-skill-gnutux-en.jpg",
+      "size": 146427,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798718576,
+      "path": "assets/images/en/ffmpeg-skill-gnutux-en.jpg"
+    },
+    {
+      "name": "ffmpeg-skill-gnutux-en.webp",
+      "size": 97334,
+      "width": 1344,
+      "height": 756,
+      "last_modified_ts": 1798718576,
+      "path": "assets/images/en/ffmpeg-skill-gnutux-en.webp"
+    },
+    {
       "name": "sadeem-project-gnutux-en.jpg",
       "size": 165599,
       "width": 1344,
@@ -4149,6 +4181,14 @@
     }
   ],
   "ar_map": {
+    "ffmpeg-skill-gnutux-ar.jpg": {
+      "w": 1344,
+      "h": 756
+    },
+    "ffmpeg-skill-gnutux-ar.webp": {
+      "w": 1344,
+      "h": 756
+    },
     "sadeem-project-gnutux-ar.jpg": {
       "w": 1344,
       "h": 756
@@ -5191,6 +5231,14 @@
     }
   },
   "en_map": {
+    "ffmpeg-skill-gnutux-en.jpg": {
+      "w": 1344,
+      "h": 756
+    },
+    "ffmpeg-skill-gnutux-en.webp": {
+      "w": 1344,
+      "h": 756
+    },
     "sadeem-project-gnutux-en.jpg": {
       "w": 1344,
       "h": 756
@@ -6224,6 +6272,6 @@
       "h": 576
     }
   },
-  "count_ar": 260,
-  "count_en": 258
+  "count_ar": 262,
+  "count_en": 260
 }
