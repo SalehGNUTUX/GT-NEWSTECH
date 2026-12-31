@@ -1,11 +1,69 @@
 {
-  "generated_at": "2026-12-31T11:46:24.054Z",
-  "count": 280,
+  "generated_at": "2026-12-31T12:03:20.795Z",
+  "count": 282,
   "by_lang": {
-    "ar": 140,
-    "en": 140
+    "ar": 141,
+    "en": 141
   },
   "articles": [
+    {
+      "title": "ffmpeg-skill: Video Editing for AI Agents... One Command and Self-Verification",
+      "slug": "ffmpeg-skill-video-editing-ai-agents",
+      "date": "2026-12-31T11:02:00.000Z",
+      "category": "ai",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "ffmpeg-skill is a coding-agent skill that turns your text instructions into real video editing via local FFmpeg. Say what should change, and it does it in one call and one encode, then checks the file it wrote. Captions, vertical video, pauses out, loudness — no cloud, no API keys.",
+      "image": "ffmpeg-skill-gnutux-en.jpg",
+      "tags": [
+        "ffmpeg-skill",
+        "FFmpeg",
+        "Video Editing",
+        "AI Agents",
+        "Claude Code",
+        "Cursor",
+        "Codex",
+        "MCP",
+        "Open Source",
+        "MIT"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-31-ffmpeg-skill-video-editing-ai-agents.md",
+      "_lang": "en",
+      "_cat": "ai"
+    },
+    {
+      "title": "ffmpeg-skill: تحرير الفيديو لوكلاء الذكاء الاصطناعي... بأمر واحد وفحص ذاتي",
+      "slug": "ffmpeg-skill-video-editing-ai-agents",
+      "date": "2026-12-31T11:00:00.000Z",
+      "category": "ai",
+      "also_in": [
+        "tech-news"
+      ],
+      "author": "GNUTUX",
+      "excerpt": "ffmpeg-skill مهارة لوكلاء البرمجة تحوّل أوامرك النصية إلى تحرير فيديو حقيقي عبر FFmpeg محلياً. قل ما تريد تغييره، فينفّذه بأمر واحد وترميز واحد، ثم يفحص الملف الذي كتبه. ترجمات، فيديو عمودي، إزالة التوقفات، ضبط الصوت — دون سحابة ولا مفاتيح API.",
+      "image": "ffmpeg-skill-gnutux-ar.jpg",
+      "tags": [
+        "ffmpeg-skill",
+        "FFmpeg",
+        "تحرير فيديو",
+        "وكلاء ذكاء اصطناعي",
+        "Claude Code",
+        "Cursor",
+        "Codex",
+        "MCP",
+        "مفتوح المصدر",
+        "MIT"
+      ],
+      "layout": "post",
+      "affiliate": null,
+      "_file": "2026-12-31-ffmpeg-skill-video-editing-ai-agents.md",
+      "_lang": "ar",
+      "_cat": "ai"
+    },
     {
       "title": "Sadeem 45: An Atomic Linux Distribution Ready for Work and Creativity with a Distinctive Identity",
       "slug": "sadeem-45-atomic-linux-distro",
